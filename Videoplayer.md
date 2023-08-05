@@ -8,4 +8,4 @@ The color will be set to 16 bits to fit the style of the Sega and the data type 
 * ## Videoplayer.CreateVideo(string VideoData)
     This will return a table of the whole decompressed video.
 * ## Videoplayer.PlayVideo(table VideoData)
-    This will obviously play the video. IF there are more than 100 elements that are in the screen then this function will disable/delete (Still thinking on it) all of the elements or until there are enough elements to play the video.
+    This will obviously play the video. IF there are more than 1000 elements that are in the screen then this function will disable/delete (Still thinking on it) all of the elements or until there are enough elements to play the video.
